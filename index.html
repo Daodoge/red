@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>$RED - Retard Eating Dips</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #ff0000 0%, #8b0000 100%);
+            color: white;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            position: relative;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            text-shadow: 3px 3px 0 #000;
+            letter-spacing: 2px;
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 0 #000;
+        }
+
+        .tokenomics {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .tokenomics h2 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            color: #ff6b6b;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 50px 20px;
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .feature-card h3 {
+            color: #ff6b6b;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+
+        .cta {
+            text-align: center;
+            padding: 80px 20px;
+            background: rgba(0, 0, 0, 0.8);
+        }
+
+        .cta h2 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background: #ff6b6b;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin: 10px;
+            transition: transform 0.3s;
+        }
+
+        .btn:hover {
+            transform: scale(1.1);
+        }
+
+        .btn.dexscreener {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .contract-section {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .contract-address {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px auto;
+            max-width: 600px;
+            font-family: monospace;
+            font-size: 1.2rem;
+            word-break: break-all;
+        }
+
+        .social-links {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .social-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 1.2rem;
+        }
+
+        .social-links a:hover {
+            text-decoration: underline;
+        }
+
+        .dexscreener-section {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .dexscreener-logo {
+            width: 100px;
+            height: 100px;
+            margin-bottom: 20px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, #ff0000, #8b0000);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .community-section {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .community-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: rgba(0, 0, 0, 0.9);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="container">
+            <h1>$RED</h1>
+            <p>RETARD EATING DIPS</p>
+            <p>The Most Delicious Meme Coin on Solana</p>
+        </div>
+    </div>
+
+    <div class="tokenomics">
+        <div class="container">
+            <h2>TOKENOMICS</h2>
+            <p>Total Supply: 1,000,000,000 $RED</p>
+            <p>Tax: 0/0 (Buy/Sell)</p>
+            <p>LP: 50% Liquidity Locked</p>
+        </div>
+    </div>
+
+    <div class="features">
+        <div class="feature-card">
+            <h3>🔥 MEME POWER</h3>
+            <p>Dipping and eating like a true retard</p>
+        </div>
+        <div class="feature-card">
+            <h3>🚀 SOLANA SPEED</h3>
+            <p>Lightning fast transactions</p>
+        </div>
+        <div class="feature-card">
+            <h3>💎 DIAMOND HANDS</h3>
+            <p>Hold strong, retard!</p>
+        </div>
+    </div>
+
+    <div class="contract-section">
+        <div class="container">
+            <h2>SOLANA CONTRACT ADDRESS</h2>
+            <div class="contract-address">
+                HWQvQs5mxmRjY6WHLjFk5UqxYzus1aQA9zawEgC4pump
+            </div>
+            <p>Official Contract: Trade Safely</p>
+        </div>
+    </div>
+
+    <div class="dexscreener-section">
+        <div class="container">
+            <div class="dexscreener-logo">DX</div>
+            <h2>DEXSCREENER CHART</h2>
+            <a href="https://dexscreener.com/solana/8h9yuurmemg57taifca9qsoptxd6rrfksbdsrzmkumzn" target="_blank" rel="noopener noreferrer">
+                <div class="btn dexscreener">
+                    📊 View Chart on DexScreener
+                </div>
+            </a>
+            <p>Track $RED price and liquidity in real-time</p>
+        </div>
+    </div>
+
+    <div class="community-section">
+        <div class="container">
+            <div class="community-icon">🏘️</div>
+            <h2>JOIN OUR X COMMUNITY</h2>
+            <a href="https://x.com/i/communities/2017057970991796470" target="_blank" rel="noopener noreferrer">
+                <div class="btn">
+                    <span>🏘️</span> Join Community
+                </div>
+            </a>
+            <p>Connect with fellow retards in our official X community</p>
+        </div>
+    </div>
+
+    <div class="social-links">
+        <div class="container">
+            <h3>FOLLOW US ON X</h3>
+            <a href="https://x.com/cooldevisback/status/2017057811205689851?s=46&t=9lWBN4Vxwb0SQ6f4jSSP7w" target="_blank" rel="noopener noreferrer">
+                🔗 Original Post: "retard eating dips"
+            </a>
+        </div>
+    </div>
+
+    <div class="cta">
+        <div class="container">
+            <h2>JOIN THE RETARD ARMY</h2>
+            <a href="https://dexscreener.com/solana/8h9yuurmemg57taifca9qsoptxd6rrfksbdsrzmkumzn" target="_blank" rel="noopener noreferrer" class="btn dexscreener">
+                <span>📊</span> TRADE ON DEX
+            </a>
+            <a href="https://x.com/i/communities/2017057970991796470" target="_blank" rel="noopener noreferrer" class="btn">
+                <span>🏘️</span> COMMUNITY
+            </a>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>Disclaimer: This is a meme coin. DYOR. Not financial advice.</p>
+        <p>© 2025 $RED - Retard Eating Dips. All rights reserved.</p>
+    </div>
+</body>
+</html>
